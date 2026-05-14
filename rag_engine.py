@@ -12,7 +12,8 @@ import os
 from collections import Counter
 
 # ==================== 配置 ====================
-KNOWLEDGE_BASE_PATH = os.path.join(os.path.dirname(__file__), "五行艾灸知识库.json")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+KNOWLEDGE_BASE_PATH = os.path.join(BASE_DIR, "五行艾灸知识库.json")
 
 # ==================== 中文分词（极简版） ====================
 

@@ -21,13 +21,17 @@ except Exception as e:
     print(f"⚠️ RAG引擎加载失败: {e}")
     RAG_AVAILABLE = False
 
-app = Flask(__name__)
+# 项目根目录（兼容各种部署环境）
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+app = Flask(__name__, template_folder=os.path.join(BASE_DIR, 'templates'),
+            static_folder=os.path.join(BASE_DIR, 'static'))
 
 # ==================== 配置 ====================
 API_BASE_URL = os.environ.get("ANTHROPIC_BASE_URL", "https://api.kimi.com/coding/")
 API_KEY = os.environ.get("ANTHROPIC_AUTH_TOKEN", "")
 API_MODEL = os.environ.get("ANTHROPIC_MODEL", "kimi-for-coding")
-KNOWLEDGE_BASE_PATH = os.path.join(os.path.dirname(__file__), "五行艾灸知识库.json")
+KNOWLEDGE_BASE_PATH = os.path.join(BASE_DIR, "五行艾灸知识库.json")
 
 # ==================== 角色定义 ====================
 ROLES = {
