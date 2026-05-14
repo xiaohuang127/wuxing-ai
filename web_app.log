@@ -1,0 +1,29 @@
+==================================================
+     🌿 五行艾灸智能助手 - Web版
+==================================================
+📚 知识库版本: 2.0.0
+🤖 模型: kimi-for-coding
+==================================================
+
+🚀 启动服务...
+
+📱 访问地址：
+   本机电脑：http://localhost:8080
+   手机访问：http://192.168.110.96:8080
+
+💡 提示：确保手机和电脑连接同一个WiFi
+
+按 Ctrl+C 停止服务
+
+ * Serving Flask app 'web_app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.110.96:8080
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [14/May/2026 13:58:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/May/2026 14:00:35] "GET /static/manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/May/2026 14:00:35] "GET /static/service-worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/May/2026 14:00:35] "GET /static/icons/icon-192x192.png HTTP/1.1" 200 -
+127.0.0.1 - - [14/May/2026 14:00:42] "GET /static/manifest.json HTTP/1.1" 200 -

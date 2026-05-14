@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(textutil -convert txt \"/Users/mac/Desktop/五行艾灸/诊断整合.rtf\" -stdout)"
+    ]
+  }
+}

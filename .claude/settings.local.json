@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"/Users/mac/Desktop/五行艾灸\")",
+      "Read(//Users/mac/Desktop/五行艾灸/**)"
+    ]
+  }
+}
